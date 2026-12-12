@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Grabaciones y temporales
+*.mp4
+*.wav
+
+# Editor
+.vscode/
